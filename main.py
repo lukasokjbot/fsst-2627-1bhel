@@ -6,7 +6,8 @@ pygame.init()
 resolution = (1024, 768)
 pygame.display.set_mode(resolution)
 # Player
-pygame.Rect(20, 20, 100, 100)
+player = pygame.Rect(20, 20, 100, 100)
+
 # 2. Game loop
 while True:
 
@@ -15,3 +16,5 @@ while True:
     for event in events:
         if event.type == 256:
             exit()
+
+    # 4. Frame zeichnen
